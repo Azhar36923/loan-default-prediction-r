@@ -41,7 +41,7 @@ The dataset is not included in this repository. Download it from Kaggle and plac
 | Random forest | 0.967 | 0.493 | 0.364 | 0.419 | 0.896 |
 | **Random forest + SMOTE** | 0.946 | 0.332 | **0.636** | 0.436 | 0.933 |
 
-![ROC curve comparison](plots/11_roc_comparison.png)
+![ROC curve comparison](Plot/11_roc_comparison.png)
 
 ## Key findings
 
@@ -52,8 +52,8 @@ The dataset is not included in this repository. Download it from Kaggle and plac
 - **Model choice depends on the business cost of errors.** The SMOTE random forest was selected because a missed defaulter is usually costlier than an extra manual review.
 
 <p float="left">
-  <img src="plots/10_confusion_matrix_rf_smote.png" width="48%" alt="Confusion matrix, random forest with SMOTE"/>
-  <img src="plots/12_variable_importance_rf_smote.png" width="48%" alt="Variable importance, random forest with SMOTE"/>
+  <img src="Plot/10_confusion_matrix_rf_smote.png" width="48%" alt="Confusion matrix, random forest with SMOTE"/>
+  <img src="Plot/12_variable_importance_rf_smote.png" width="48%" alt="Variable importance, random forest with SMOTE"/>
 </p>
 
 ## Limitations and next steps
@@ -69,15 +69,15 @@ R, RStudio, caret, rpart, rpart.plot, randomForest, smotefamily, pROC, corrplot,
 
 ```
 ├── README.md
-├── loan_default_analysis.R     # full analysis: EDA, models, tuning, SMOTE, evaluation
-├── plots/                      # charts produced by the R script (PNG)
-└── reports/
+├── loan_default_analysis_with_outputs.R     # full analysis: EDA, models, tuning, SMOTE, evaluation
+├── Plot/                      # charts produced by the R script (PNG)
+└── Report Folder/
     ├── Final_Report_Loan_Default_Prediction.pdf
     ├── Project_Proposal.pdf
     └── Project_Work_Plan.pdf
 ```
 
-**Reports:** [Final report](reports/Final_Report_Loan_Default_Prediction.pdf) · [Project proposal](reports/Project_Proposal.pdf) · [Work plan](reports/Project_Work_Plan.pdf)
+**Reports:** [Final report](Report%20Folder/Final_Report_Loan_Default_Prediction.pdf) · [Project proposal](Report%20Folder/Project_Proposal.pdf) · [Work plan](Report%20Folder/Project_Work_Plan.pdf)
 
 ## How to run
 
@@ -89,7 +89,7 @@ R, RStudio, caret, rpart, rpart.plot, randomForest, smotefamily, pROC, corrplot,
    install.packages(c("caret", "corrplot", "ggplot2", "pROC", "rpart",
                       "rpart.plot", "randomForest", "smotefamily", "car"))
    ```
-5. Open `loan_default_analysis.R`, set the working directory to the repository folder (**Session > Set Working Directory > To Source File Location**), and run the script.
+5. Open `loan_default_analysis_with_outputs.R`, set the working directory to the repository folder (**Session > Set Working Directory > To Source File Location**), and run the script.
 
 Random seeds are fixed (`set.seed(123)`), but small differences can appear across R and package versions.
 
