@@ -1,4 +1,4 @@
-# # Predicting Loan Default Using Logistic Regression, Decision Trees, Random Forests, and SMOTE-Based Oversampling
+# Predicting Loan Default Using Logistic Regression, Decision Trees, Random Forests, and SMOTE-Based Oversampling
 
 Predicting which borrowers will default on a loan using logistic regression, decision trees, random forests, and a SMOTE-balanced random forest. The project focuses on a common problem in credit risk modeling: only 3.3% of customers default, so a model can look 97% accurate while missing most defaulters.
 
